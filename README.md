@@ -1,12 +1,6 @@
-<h1 align="center">Hi, I'm Adriel Funini 👋</h1>
+# Adriel Funini
 
-<h3 align="center">
-  Junior Full-Stack Developer | React • JavaScript • Node.js • Express • MongoDB
-</h3>
-
-<p align="center">
-  Building modern web applications from frontend interfaces to backend APIs.
-</p>
+**Junior Software Engineer | JavaScript • React • Node.js • Express.js • MongoDB • Google Cloud • Linux**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adrielfunini">
@@ -20,86 +14,123 @@
   </a>
 </p>
 
+## About Me
 
-## 👨‍💻 About Me
+I'm a Junior Software Engineer based in Leiria, Portugal, with hands-on experience building full-stack web applications through TripleTen's Full-Stack Web Development program and portfolio projects. My final certification is pending.
 
-I'm a **Junior Full-Stack Developer based in Leiria, Portugal**. I started with frontend development and now build interfaces with **React** and backend APIs with **Node.js, Express, MongoDB and Mongoose**.
+My work covers React interfaces, backend APIs, frontend/backend integration, authentication and authorization, automated testing, and cloud deployment. For Around the U.S., I connected a React client to my own Express API and MongoDB database, then deployed the application on a Linux virtual machine in Google Cloud.
 
-I'm completing the **TripleTen Full-Stack Web Development Bootcamp**, with a growing interest in backend development and Software Engineering.
+I'm seeking international junior opportunities in Software Engineering, Full-Stack, Frontend, and Backend Development. I'm available for remote work and international relocation.
 
-**Open to Junior Full-Stack / Frontend opportunities in Europe and remote teams.**
+## Tech Stack
 
-## 🛠️ Core Stack
+Technologies used in my training and projects.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vite,postman&perline=6" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Git, GitHub, Vite and Postman" />
-</p>
+### Languages & Frontend
 
-## 🚀 Featured Projects
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-24292f?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-24292f?style=flat-square)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-24292f?style=flat-square)
+![React Router](https://img.shields.io/badge/React%20Router-24292f?style=flat-square)
 
-### Around the U.S. — React
+### Backend & Databases
 
-A responsive photo-sharing application with editable profiles, location cards and REST API integration.
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square)
+![Express.js](https://img.shields.io/badge/Express.js-24292f?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square)
+![Mongoose](https://img.shields.io/badge/Mongoose-24292f?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-24292f?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-24292f?style=flat-square)
+![bcrypt](https://img.shields.io/badge/bcrypt-24292f?style=flat-square)
+![Celebrate / Joi](https://img.shields.io/badge/Celebrate%20%2F%20Joi-24292f?style=flat-square)
+![Winston](https://img.shields.io/badge/Winston-24292f?style=flat-square)
 
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/adrielfunini16/web_project_around_react)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://adrielfunini16.github.io/web_project_around_react/)
+### Cloud & Infrastructure
 
-[![Around React: live gallery, profile editor and image popup](assets/around-react-preview.gif)](https://adrielfunini16.github.io/web_project_around_react/)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-24292f?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat-square)
+![PM2](https://img.shields.io/badge/PM2-24292f?style=flat-square)
+![Certbot](https://img.shields.io/badge/Certbot-24292f?style=flat-square)
+![HTTPS](https://img.shields.io/badge/HTTPS-24292f?style=flat-square)
 
-- Add/delete cards and like/unlike photos.
-- Edit profile details and avatar; open images in popups.
-- Reusable components with React Hooks and Context.
-- Data persistence through an external REST API.
+### Testing & Development Tools
 
-**Stack:** React • JavaScript ES6+ • Vite • HTML • CSS • REST APIs
+![Jest](https://img.shields.io/badge/Jest-24292f?style=flat-square)
+![Supertest](https://img.shields.io/badge/Supertest-24292f?style=flat-square)
+![Vitest](https://img.shields.io/badge/Vitest-24292f?style=flat-square)
+![React Testing Library](https://img.shields.io/badge/React%20Testing%20Library-24292f?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-24292f?style=flat-square)
+![Git](https://img.shields.io/badge/Git-24292f?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS%20Code-24292f?style=flat-square)
+![ESLint](https://img.shields.io/badge/ESLint-24292f?style=flat-square)
 
-### Around the U.S. — Express Backend
+## Featured Projects
 
-Backend REST API for the Around application built with Node.js, Express, MongoDB and Mongoose.
+### Around the U.S. — Full-Stack
 
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/adrielfunini16/web_project_around_express)
+My most complete portfolio application: a responsive photo-sharing platform with a React frontend, a Node.js/Express REST API, and MongoDB persistence.
 
-- Users and cards resources with MongoDB persistence.
-- Controllers, routers and middleware.
-- Mongoose validation and error handling.
-- Profile updates and like/unlike operations.
+[Live application](https://around.clux.com) · [Full-stack repository](https://github.com/adrielfunini16/web_project_api_full) · [Frontend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/frontend) · [Backend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/backend)
 
-**Stack:** Node.js • Express • MongoDB • Mongoose • JavaScript
+- **Frontend:** React components, Hooks, Context, React Router, editable profiles and avatars, image cards, previews, and likes.
+- **Authentication and authorization:** registration and login, JWT verification, bcrypt password hashing, protected routes, and server-side ownership checks for card deletion.
+- **API and persistence:** integrated frontend/backend requests, MongoDB and Mongoose models, Celebrate/Joi validation, centralized error handling, and Winston logging.
+- **Automated tests:** Jest and Supertest for API behavior; Vitest and React Testing Library for frontend flows.
+- **Deployment:** Google Cloud Compute Engine, Linux, Nginx reverse proxy, PM2 process management, and HTTPS with Certbot.
 
-*Local development API; authentication and integration with the React demo are planned.*
+[API base URL](https://api.around.clux.com) — protected endpoints require a JWT. Opening the API without authentication returns `401 Unauthorized`.
+
+<details>
+<summary>Earlier development stages</summary>
+
+These repositories document the progression toward the integrated full-stack application:
+
+- [Vanilla JavaScript](https://github.com/adrielfunini16/web_project_around_pt)
+- [React frontend](https://github.com/adrielfunini16/web_project_around_react) · [Earlier demo](https://adrielfunini16.github.io/web_project_around_react/)
+- [Frontend authentication](https://github.com/adrielfunini16/web_project_around_auth)
+- [Express and MongoDB backend](https://github.com/adrielfunini16/web_project_around_express)
+
+[![Earlier React version: gallery, profile editor and image popup](assets/around-react-preview.gif)](https://adrielfunini16.github.io/web_project_around_react/)
+
+</details>
 
 ### Expense Tracker
 
-A JavaScript application for managing a budget and tracking expenses by category.
+A vanilla JavaScript application for setting a budget and tracking expenses by category.
 
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/adrielfunini16/web_project_expenses_pt)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://adrielfunini16.github.io/web_project_expenses_pt/)
+[Live demo](https://adrielfunini16.github.io/web_project_expenses_pt/) · [Repository](https://github.com/adrielfunini16/web_project_expenses_pt)
 
-- Set a budget and add/remove categorized expenses.
-- Calculate totals, averages and remaining balance automatically.
-- Update the interface dynamically through DOM manipulation.
+- Add and remove categorized expenses, update the budget, and clear the expense list.
+- Calculate total and average spending, remaining balance, and category summaries.
+- Update the interface through DOM manipulation and event handling.
 
-**Stack:** JavaScript • HTML • CSS • DOM
+**Stack:** JavaScript · HTML5 · CSS3
 
-## 📚 Currently Learning
+## Currently Learning
 
-**Next priorities: TypeScript • SQL • PostgreSQL**
+- Strengthening JavaScript fundamentals, data structures, algorithms, and problem-solving.
+- Developing professional and technical English for interviews and team communication.
+- Next learning priorities: TypeScript, SQL, and PostgreSQL.
 
-Expanding my JavaScript knowledge and exploring relational databases alongside the final stages of my bootcamp.
+## Languages
 
-<img src="https://skillicons.dev/icons?i=ts,postgres" alt="TypeScript and PostgreSQL: next learning priorities" />
+- **Portuguese:** Native.
+- **English:** B1, progressing toward B2.
+- **Spanish:** Conversational.
 
-## 🌍 Languages
+## GitHub Stats
 
-Portuguese — Native · English — B1, progressing toward B2
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adrielfunini16&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Adriel's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adrielfunini16&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages in Adriel's repositories" />
+<p>
+  <img width="420" src="https://github-readme-stats.vercel.app/api?username=adrielfunini16&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="Adriel's GitHub statistics" />
+</p>
+<p>
+  <img width="340" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adrielfunini16&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages across public repositories; not a measure of proficiency" />
 </p>
 
-## 🤝 Contact
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/adrielfunini) · [Email](mailto:adrielfunini16@gmail.com)
