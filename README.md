@@ -1,6 +1,7 @@
-# Adriel Funini
+<h1 align="center">Hi, I'm Adriel Funini 👋</h1>
 
-**Junior Software Engineer | JavaScript • React • Node.js • Express.js • MongoDB • Google Cloud • Linux**
+<h3 align="center">Junior Software Engineer | JavaScript • React • Node.js • Express.js • MongoDB • Google Cloud • Linux</h3>
+<p align="center">Full-stack web applications · REST APIs · Cloud deployment</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adrielfunini">
@@ -28,45 +29,45 @@ Technologies used in my training and projects.
 
 ### Languages & Frontend
 
-![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-24292f?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-24292f?style=flat-square)
-![React](https://img.shields.io/badge/React-24292f?style=flat-square)
-![Vite](https://img.shields.io/badge/Vite-24292f?style=flat-square)
-![React Router](https://img.shields.io/badge/React%20Router-24292f?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 
 ### Backend & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square)
-![Express.js](https://img.shields.io/badge/Express.js-24292f?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square)
-![Mongoose](https://img.shields.io/badge/Mongoose-24292f?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-24292f?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-24292f?style=flat-square)
-![bcrypt](https://img.shields.io/badge/bcrypt-24292f?style=flat-square)
-![Celebrate / Joi](https://img.shields.io/badge/Celebrate%20%2F%20Joi-24292f?style=flat-square)
-![Winston](https://img.shields.io/badge/Winston-24292f?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-303030?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-303030?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-475569?style=for-the-badge)
+![Celebrate / Joi](https://img.shields.io/badge/Celebrate%20%2F%20Joi-475569?style=for-the-badge)
+![Winston](https://img.shields.io/badge/Winston-303030?style=for-the-badge)
 
 ### Cloud & Infrastructure
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-24292f?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square)
-![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat-square)
-![PM2](https://img.shields.io/badge/PM2-24292f?style=flat-square)
-![Certbot](https://img.shields.io/badge/Certbot-24292f?style=flat-square)
-![HTTPS](https://img.shields.io/badge/HTTPS-24292f?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![Certbot](https://img.shields.io/badge/Certbot-303030?style=for-the-badge)
+![HTTPS](https://img.shields.io/badge/HTTPS-475569?style=for-the-badge)
 
 ### Testing & Development Tools
 
-![Jest](https://img.shields.io/badge/Jest-24292f?style=flat-square)
-![Supertest](https://img.shields.io/badge/Supertest-24292f?style=flat-square)
-![Vitest](https://img.shields.io/badge/Vitest-24292f?style=flat-square)
-![React Testing Library](https://img.shields.io/badge/React%20Testing%20Library-24292f?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-24292f?style=flat-square)
-![Git](https://img.shields.io/badge/Git-24292f?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS%20Code-24292f?style=flat-square)
-![ESLint](https://img.shields.io/badge/ESLint-24292f?style=flat-square)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-475569?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=for-the-badge&logo=vitest&logoColor=white)
+![React Testing Library](https://img.shields.io/badge/React%20Testing%20Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 
 ## Featured Projects
 
@@ -74,7 +75,7 @@ Technologies used in my training and projects.
 
 My most complete portfolio application: a responsive photo-sharing platform with a React frontend, a Node.js/Express REST API, and MongoDB persistence.
 
-[Live application](https://around.clux.com) · [Full-stack repository](https://github.com/adrielfunini16/web_project_api_full) · [Frontend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/frontend) · [Backend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/backend)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge)](https://around.clux.com) [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/adrielfunini16/web_project_api_full) · [Frontend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/frontend) · [Backend source](https://github.com/adrielfunini16/web_project_api_full/tree/main/backend)
 
 - **Frontend:** React components, Hooks, Context, React Router, editable profiles and avatars, image cards, previews, and likes.
 - **Authentication and authorization:** registration and login, JWT verification, bcrypt password hashing, protected routes, and server-side ownership checks for card deletion.
@@ -83,6 +84,21 @@ My most complete portfolio application: a responsive photo-sharing platform with
 - **Deployment:** Google Cloud Compute Engine, Linux, Nginx reverse proxy, PM2 process management, and HTTPS with Certbot.
 
 [API base URL](https://api.around.clux.com) — protected endpoints require a JWT. Opening the API without authentication returns `401 Unauthorized`.
+
+**Project preview — earlier React version**
+
+[![Earlier React version: gallery, profile editor and image popup](assets/around-react-preview.gif)](https://adrielfunini16.github.io/web_project_around_react/)
+
+**Application architecture**
+
+```mermaid
+flowchart LR
+  A[React client] -->|HTTPS / REST| B[Nginx]
+  B --> C[Express API / PM2]
+  C --> D[(MongoDB)]
+```
+
+Google Cloud Compute Engine · Linux · Certbot
 
 <details>
 <summary>Earlier development stages</summary>
@@ -93,8 +109,6 @@ These repositories document the progression toward the integrated full-stack app
 - [React frontend](https://github.com/adrielfunini16/web_project_around_react) · [Earlier demo](https://adrielfunini16.github.io/web_project_around_react/)
 - [Frontend authentication](https://github.com/adrielfunini16/web_project_around_auth)
 - [Express and MongoDB backend](https://github.com/adrielfunini16/web_project_around_express)
-
-[![Earlier React version: gallery, profile editor and image popup](assets/around-react-preview.gif)](https://adrielfunini16.github.io/web_project_around_react/)
 
 </details>
 
